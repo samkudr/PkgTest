@@ -8,37 +8,34 @@
 
 /* Begin PBXBuildFile section */
 		569B0B462F33657400531ED9 /* MacrosForSwift in Frameworks */ = {isa = PBXBuildFile; platformFilter = maccatalyst; productRef = 569B0B452F33657400531ED9 /* MacrosForSwift */; };
-		56EAF6112F336ACB00AC3C9C /* PkgTestCMD in CopyFiles */ = {isa = PBXBuildFile; fileRef = 56EAF6072F336A9900AC3C9C /* PkgTestCMD */; platformFilter = maccatalyst; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		56EAF6142F336AFF00AC3C9C /* MacrosForSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 56EAF6132F336AFF00AC3C9C /* MacrosForSwift */; };
+		56EAF6642F33719A00AC3C9C /* PkgTestCMD in CopyFiles */ = {isa = PBXBuildFile; fileRef = 56EAF6612F33717000AC3C9C /* PkgTestCMD */; platformFilter = maccatalyst; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		56EAF60E2F336AB400AC3C9C /* PBXContainerItemProxy */ = {
+		56EAF6602F33717000AC3C9C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 569B0B2E2F33651100531ED9 /* Project object */;
+			containerPortal = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 56EAF6452F33703E00AC3C9C;
+			remoteInfo = PkgTestCMD;
+		};
+		56EAF6622F33718700AC3C9C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
 			proxyType = 1;
-			remoteGlobalIDString = 56EAF6062F336A9900AC3C9C;
+			remoteGlobalIDString = 56EAF6442F33703E00AC3C9C;
 			remoteInfo = PkgTestCMD;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		56EAF6052F336A9900AC3C9C /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = /usr/share/man/man1/;
-			dstSubfolderSpec = 0;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 1;
-		};
 		56EAF6102F336ABF00AC3C9C /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 6;
 			files = (
-				56EAF6112F336ACB00AC3C9C /* PkgTestCMD in CopyFiles */,
+				56EAF6642F33719A00AC3C9C /* PkgTestCMD in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,18 +43,13 @@
 
 /* Begin PBXFileReference section */
 		569B0B362F33651100531ED9 /* PkgTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PkgTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		56EAF6072F336A9900AC3C9C /* PkgTestCMD */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = PkgTestCMD; sourceTree = BUILT_PRODUCTS_DIR; };
+		56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = PkgTestCMD.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		569B0B382F33651100531ED9 /* PkgTest */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = PkgTest;
-			sourceTree = "<group>";
-		};
-		56EAF6082F336A9900AC3C9C /* PkgTestCMD */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PkgTestCMD;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -71,22 +63,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		56EAF6042F336A9900AC3C9C /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				56EAF6142F336AFF00AC3C9C /* MacrosForSwift in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		569B0B2D2F33651100531ED9 = {
 			isa = PBXGroup;
 			children = (
+				56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */,
 				569B0B382F33651100531ED9 /* PkgTest */,
-				56EAF6082F336A9900AC3C9C /* PkgTestCMD */,
 				56EAF6122F336AFF00AC3C9C /* Frameworks */,
 				569B0B372F33651100531ED9 /* Products */,
 			);
@@ -96,7 +80,6 @@
 			isa = PBXGroup;
 			children = (
 				569B0B362F33651100531ED9 /* PkgTest.app */,
-				56EAF6072F336A9900AC3C9C /* PkgTestCMD */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -106,6 +89,14 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		56EAF65D2F33717000AC3C9C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				56EAF6612F33717000AC3C9C /* PkgTestCMD */,
+			);
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -123,7 +114,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				56EAF60F2F336AB400AC3C9C /* PBXTargetDependency */,
+				56EAF6632F33718700AC3C9C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				569B0B382F33651100531ED9 /* PkgTest */,
@@ -136,29 +127,6 @@
 			productReference = 569B0B362F33651100531ED9 /* PkgTest.app */;
 			productType = "com.apple.product-type.application";
 		};
-		56EAF6062F336A9900AC3C9C /* PkgTestCMD */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 56EAF60B2F336A9900AC3C9C /* Build configuration list for PBXNativeTarget "PkgTestCMD" */;
-			buildPhases = (
-				56EAF6032F336A9900AC3C9C /* Sources */,
-				56EAF6042F336A9900AC3C9C /* Frameworks */,
-				56EAF6052F336A9900AC3C9C /* CopyFiles */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				56EAF6082F336A9900AC3C9C /* PkgTestCMD */,
-			);
-			name = PkgTestCMD;
-			packageProductDependencies = (
-				56EAF6132F336AFF00AC3C9C /* MacrosForSwift */,
-			);
-			productName = PkgTestCMD;
-			productReference = 56EAF6072F336A9900AC3C9C /* PkgTestCMD */;
-			productType = "com.apple.product-type.tool";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -170,9 +138,6 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					569B0B352F33651100531ED9 = {
-						CreatedOnToolsVersion = 26.2;
-					};
-					56EAF6062F336A9900AC3C9C = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -192,13 +157,28 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 569B0B372F33651100531ED9 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 56EAF65D2F33717000AC3C9C /* Products */;
+					ProjectRef = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				569B0B352F33651100531ED9 /* PkgTest */,
-				56EAF6062F336A9900AC3C9C /* PkgTestCMD */,
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		56EAF6612F33717000AC3C9C /* PkgTestCMD */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.executable";
+			path = PkgTestCMD;
+			remoteRef = 56EAF6602F33717000AC3C9C /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		569B0B342F33651100531ED9 /* Resources */ = {
@@ -218,21 +198,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		56EAF6032F336A9900AC3C9C /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		56EAF60F2F336AB400AC3C9C /* PBXTargetDependency */ = {
+		56EAF6632F33718700AC3C9C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
+			name = PkgTestCMD;
 			platformFilter = maccatalyst;
-			target = 56EAF6062F336A9900AC3C9C /* PkgTestCMD */;
-			targetProxy = 56EAF60E2F336AB400AC3C9C /* PBXContainerItemProxy */;
+			targetProxy = 56EAF6622F33718700AC3C9C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -443,38 +416,6 @@
 			};
 			name = Release;
 		};
-		56EAF60C2F336A9900AC3C9C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = UL42E26L2W;
-				ENABLE_HARDENED_RUNTIME = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = kse.PkgTestCMD;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		56EAF60D2F336A9900AC3C9C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = UL42E26L2W;
-				ENABLE_HARDENED_RUNTIME = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = kse.PkgTestCMD;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -496,15 +437,6 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		56EAF60B2F336A9900AC3C9C /* Build configuration list for PBXNativeTarget "PkgTestCMD" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				56EAF60C2F336A9900AC3C9C /* Debug */,
-				56EAF60D2F336A9900AC3C9C /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -520,11 +452,6 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		569B0B452F33657400531ED9 /* MacrosForSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 569B0B442F33657400531ED9 /* XCRemoteSwiftPackageReference "MacrosForSwift" */;
-			productName = MacrosForSwift;
-		};
-		56EAF6132F336AFF00AC3C9C /* MacrosForSwift */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 569B0B442F33657400531ED9 /* XCRemoteSwiftPackageReference "MacrosForSwift" */;
 			productName = MacrosForSwift;
