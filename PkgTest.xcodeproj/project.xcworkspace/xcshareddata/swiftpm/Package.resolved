@@ -1,0 +1,24 @@
+{
+  "originHash" : "e5836d3f9bc4209d5cd872ee3a12325ca9c1d3ede57d61cfe8cee8e6874552ec",
+  "pins" : [
+    {
+      "identity" : "macrosforswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/samkudr/MacrosForSwift",
+      "state" : {
+        "revision" : "752a25f7c1b89b902c026c00b8770593136cf464",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-syntax.git",
+      "state" : {
+        "revision" : "64889f0c732f210a935a0ad7cda38f77f876262d",
+        "version" : "509.1.1"
+      }
+    }
+  ],
+  "version" : 3
+}
