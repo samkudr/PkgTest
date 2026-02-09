@@ -8,25 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		569B0B462F33657400531ED9 /* MacrosForSwift in Frameworks */ = {isa = PBXBuildFile; platformFilter = maccatalyst; productRef = 569B0B452F33657400531ED9 /* MacrosForSwift */; };
-		56EAF6642F33719A00AC3C9C /* PkgTestCMD in CopyFiles */ = {isa = PBXBuildFile; fileRef = 56EAF6612F33717000AC3C9C /* PkgTestCMD */; platformFilter = maccatalyst; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 /* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		56EAF6602F33717000AC3C9C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 56EAF6452F33703E00AC3C9C;
-			remoteInfo = PkgTestCMD;
-		};
-		56EAF6622F33718700AC3C9C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
-			proxyType = 1;
-			remoteGlobalIDString = 56EAF6442F33703E00AC3C9C;
-			remoteInfo = PkgTestCMD;
-		};
-/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		56EAF6102F336ABF00AC3C9C /* CopyFiles */ = {
@@ -35,7 +17,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 6;
 			files = (
-				56EAF6642F33719A00AC3C9C /* PkgTestCMD in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -43,7 +24,6 @@
 
 /* Begin PBXFileReference section */
 		569B0B362F33651100531ED9 /* PkgTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PkgTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = PkgTestCMD.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -69,7 +49,6 @@
 		569B0B2D2F33651100531ED9 = {
 			isa = PBXGroup;
 			children = (
-				56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */,
 				569B0B382F33651100531ED9 /* PkgTest */,
 				56EAF6122F336AFF00AC3C9C /* Frameworks */,
 				569B0B372F33651100531ED9 /* Products */,
@@ -91,14 +70,6 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		56EAF65D2F33717000AC3C9C /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				56EAF6612F33717000AC3C9C /* PkgTestCMD */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -114,7 +85,6 @@
 			buildRules = (
 			);
 			dependencies = (
-				56EAF6632F33718700AC3C9C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				569B0B382F33651100531ED9 /* PkgTest */,
@@ -157,28 +127,12 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 569B0B372F33651100531ED9 /* Products */;
 			projectDirPath = "";
-			projectReferences = (
-				{
-					ProductGroup = 56EAF65D2F33717000AC3C9C /* Products */;
-					ProjectRef = 56EAF65C2F33717000AC3C9C /* PkgTestCMD.xcodeproj */;
-				},
-			);
 			projectRoot = "";
 			targets = (
 				569B0B352F33651100531ED9 /* PkgTest */,
 			);
 		};
 /* End PBXProject section */
-
-/* Begin PBXReferenceProxy section */
-		56EAF6612F33717000AC3C9C /* PkgTestCMD */ = {
-			isa = PBXReferenceProxy;
-			fileType = "compiled.mach-o.executable";
-			path = PkgTestCMD;
-			remoteRef = 56EAF6602F33717000AC3C9C /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		569B0B342F33651100531ED9 /* Resources */ = {
@@ -199,15 +153,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		56EAF6632F33718700AC3C9C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = PkgTestCMD;
-			platformFilter = maccatalyst;
-			targetProxy = 56EAF6622F33718700AC3C9C /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		569B0B3F2F33651300531ED9 /* Debug */ = {
