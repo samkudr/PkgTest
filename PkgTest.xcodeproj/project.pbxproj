@@ -10,17 +10,26 @@
 		569B0B462F33657400531ED9 /* MacrosForSwift in Frameworks */ = {isa = PBXBuildFile; platformFilter = maccatalyst; productRef = 569B0B452F33657400531ED9 /* MacrosForSwift */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXCopyFilesBuildPhase section */
-		56EAF6102F336ABF00AC3C9C /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
+/* Begin PBXShellScriptBuildPhase section */
+		56EAF6102F336ABF00AC3C9C /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 6;
 			files = (
 			);
+			inputPaths = (
+				"$(SRCROOT)/PkgTest/CopyPkgTestCMD.sh",
+				"$(BUILD_DIR)/PkgTestCMD/$(CONFIGURATION)/PkgTestCMD",
+			);
+			name = "Copy PkgTestCMD";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(EXECUTABLE_FOLDER_PATH)/PkgTestCMD",
+				"$(DSTROOT)$(INSTALL_PATH)/$(EXECUTABLE_FOLDER_PATH)/PkgTestCMD",
+			);
 			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/PkgTest/CopyPkgTestCMD.sh\"\n";
 		};
-/* End PBXCopyFilesBuildPhase section */
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXFileReference section */
 		569B0B362F33651100531ED9 /* PkgTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PkgTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -80,7 +89,7 @@
 				569B0B322F33651100531ED9 /* Sources */,
 				569B0B332F33651100531ED9 /* Frameworks */,
 				569B0B342F33651100531ED9 /* Resources */,
-				56EAF6102F336ABF00AC3C9C /* CopyFiles */,
+				56EAF6102F336ABF00AC3C9C /* ShellScript */,
 			);
 			buildRules = (
 			);
