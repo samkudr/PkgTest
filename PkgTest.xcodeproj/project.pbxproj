@@ -22,8 +22,7 @@
 			);
 			name = "Copy PkgTestCMD";
 			outputPaths = (
-				"$(BUILT_PRODUCTS_DIR)/$(EXECUTABLE_FOLDER_PATH)/PkgTestCMD",
-				"$(DSTROOT)$(INSTALL_PATH)/$(EXECUTABLE_FOLDER_PATH)/PkgTestCMD",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_FOLDER_PATH)/PkgTestCMD",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
